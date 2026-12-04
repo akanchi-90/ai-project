@@ -6,3 +6,5 @@ with open("harryStudents.csv") as file:
         student = {"name" : name,"color" : color}
         students.append(student)
 
+for student in sorted(students,key= lambda test : student["name"]):
+    print(f"{student['name']} is in {student['color']}")
